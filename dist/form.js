@@ -1,6 +1,6 @@
 "use strict";
 
-const whatsappNumber = "5514999551272";
+const whatsappNumber = "5514999051272";
 const draftKey = "vino-pa-validacao-reservas-v1";
 const form = document.querySelector("#validation");
 const fields = Array.from(form.querySelectorAll("textarea"));
